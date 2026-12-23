@@ -1,0 +1,8 @@
+[build]
+public_url = "/park-drive/"
+locked = true
+
+[[hooks]]
+stage = "post_build"
+command = "python"
+command_arguments = ["tools/csp.py"]

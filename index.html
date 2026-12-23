@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' HASHES; connect-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11141c">
+<title>Park Drive · 주차 &amp; 와인딩</title>
+<link rel="icon" href="data:,">
+<link data-trunk rel="rust" data-wasm-opt="0">
+<link data-trunk rel="css" href="style.css">
+</head>
+<body>
+<header><strong><i></i>Park Drive</strong><span id="mode">GARAGE</span><button id="help">조작법 <b>?</b></button></header>
+<main>
+<div id="studio">
+<canvas id="world" aria-label="차량과 주행 코스"></canvas>
+<section class="showroom">
+<div class="identity"><small id="brand"></small><h1 id="model"></h1><span id="trim"></span></div>
+<div class="orbit"><button id="turn" aria-label="차량 회전">↻ 회전</button><span id="count"></span></div>
+<div class="paint"><div id="swatches"></div><span id="paint"></span></div>
+</section>
+<div class="hud" hidden>
+<div class="readout"><span id="gear"></span><strong id="speed"></strong> km/h</div>
+<span id="hint"></span>
+<span class="clock"><b id="timer"></b> <span id="hits"></span></span>
+</div>
+</div>
+<aside>
+<div class="group">
+<label for="car">차량 선택 <small id="drive"></small></label>
+<div class="row"><button id="prev" aria-label="이전 차량">‹</button><select id="car"></select><button id="next" aria-label="다음 차량">›</button></div>
+<div id="specs"></div>
+</div>
+<div class="group">
+<label for="stage">코스 선택 <small id="stageNo"></small></label>
+<select id="stage"></select>
+<p id="brief"></p>
+<div class="score">최고 기록 <b id="best"></b></div>
+</div>
+<label class="sens" for="sense">조향 감도 <input id="sense" type="range" min="55" max="150" value="100"><output id="level">100%</output></label>
+<button id="start">주행 시작 <span>→</span></button>
+</aside>
+<section id="console" hidden>
+<div class="tools"><button id="garage">‹ 차고</button><button id="restart">↻ 재시작</button><button id="view"></button></div>
+<div class="pad">
+<div id="wheel" role="img" aria-label="핸들"><div></div></div>
+<div class="gears"><button id="forward">D</button><button id="reverse">R</button></div>
+<button id="brake">제동</button><button id="gas">가속</button>
+</div>
+<div class="keys"><kbd>←</kbd><kbd>→</kbd> 조향　<kbd>↑</kbd> 가속　<kbd>↓</kbd> 제동　<kbd>D</kbd><kbd>R</kbd> 기어　<kbd>C</kbd> 시점</div>
+</section>
+</main>
+<dialog id="manual"><small>DRIVER GUIDE</small><h2>조작법</h2><p>민트색 구역 안에 차를 반듯하게 세우세요. 노란 점선은 현재 핸들 각도에서의 예상 경로예요. 와인딩에서는 S자 도로를 따라 달린 뒤 끝에서 제동하세요.</p>
+<p>방향키로 조향·가속·제동합니다. D / R로 전진·후진을 선택하고 C로 시점을 변경하세요. 스페이스로 제동할 수 있습니다.</p>
+<p>핸들 테두리를 돌리거나 가운데를 좌우로 드래그하세요. 게임패드는 왼쪽 스틱으로 조향하고 RT로 가속, LT로 제동합니다. A는 전진, B는 후진, Y는 시점 변경입니다.</p>
+<p id="notes"></p><button id="close">확인</button></dialog>
+<dialog id="finish"><small id="result-title"></small><h2 id="stars"></h2><p id="summary"></p><label for="link">기록 링크</label><input id="link" readonly><button id="again">다시 도전</button><button id="back">차고로</button></dialog>
+</body></html>

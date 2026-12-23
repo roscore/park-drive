@@ -1,0 +1,1499 @@
+[
+  {
+    "id": "sorento",
+    "brand": "기아",
+    "name": "쏘렌토",
+    "trim": "MQ4 HEV AWD 7인승",
+    "market": "domestic",
+    "rank": 1,
+    "count": 88596,
+    "period": "2026-01/2026-11",
+    "length_mm": 4815,
+    "width_mm": 1900,
+    "height_mm": 1700,
+    "wheelbase_mm": 2815,
+    "front_mm": 925,
+    "rear_mm": 1075,
+    "radius_mm": 5800,
+    "spec_url": "https://www.auto-data.net/en/kia-sorento-iv-facelift-2024-1.6-t-gdi-215hp-full-hybrid-awd-automatic-7-seat-52556",
+    "radius_url": "https://www.auto-data.net/en/kia-sorento-iv-facelift-2024-1.6-t-gdi-215hp-full-hybrid-awd-automatic-7-seat-52556",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "suv",
+      "hood": 26,
+      "roof_front": 64,
+      "roof_rear": 13,
+      "pillar": 12,
+      "rear_deck": 5,
+      "nose": 61,
+      "wheel_cm": 74,
+      "head": "fork",
+      "tail": "twin",
+      "wing": false,
+      "intake": "wide",
+      "rails": true,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4563",
+    "colors": [
+      {
+        "name": "스노우 화이트 펄",
+        "rgb": "f6f6f6"
+      },
+      {
+        "name": "볼캐닉 샌드 브라운",
+        "rgb": "8e897b"
+      },
+      {
+        "name": "시티스케이프 그린",
+        "rgb": "404f4c"
+      },
+      {
+        "name": "인터스텔라 그레이",
+        "rgb": "2c3033"
+      },
+      {
+        "name": "오로라 블랙펄",
+        "rgb": "1f1b22"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 1959,
+      "tire_mm": 235,
+      "power_kw": 158.13,
+      "torque_nm": 367,
+      "rating": "system",
+      "source_url": "https://www.auto-data.net/en/kia-sorento-iv-facelift-2024-1.6-t-gdi-215hp-full-hybrid-awd-automatic-7-seat-52556",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "grandeur",
+    "brand": "현대",
+    "name": "그랜저",
+    "trim": "GN7 1.6 HEV",
+    "market": "domestic",
+    "rank": 2,
+    "count": 73132,
+    "period": "2026-01/2026-11",
+    "length_mm": 5035,
+    "width_mm": 1880,
+    "height_mm": 1460,
+    "wheelbase_mm": 2895,
+    "front_mm": 970,
+    "rear_mm": 1170,
+    "radius_mm": null,
+    "spec_url": "https://www.hyundai.com/contents/repn-car/catalog/grandeur-catalog.pdf#page=21",
+    "radius_url": null,
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "sedan",
+      "hood": 32,
+      "roof_front": 57,
+      "roof_rear": 24,
+      "pillar": 32,
+      "rear_deck": 14,
+      "nose": 56,
+      "wheel_cm": 72,
+      "head": "bar",
+      "tail": "bar",
+      "wing": false,
+      "intake": "slim",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://www.carisyou.com/car/6945/Spec",
+    "colors": [
+      {
+        "name": "트랜스미션 블루 펄",
+        "rgb": "526479"
+      },
+      {
+        "name": "세레니티 화이트 펄",
+        "rgb": "efeeee"
+      },
+      {
+        "name": "큐레이티드 실버 메탈릭",
+        "rgb": "abb0b5"
+      },
+      {
+        "name": "어비스 블랙 펄",
+        "rgb": "212125"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1700,
+      "tire_mm": 225,
+      "power_kw": 132.39,
+      "torque_nm": 264.78,
+      "rating": "engine",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4188&Lineup=54008",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "sportage",
+    "brand": "기아",
+    "name": "스포티지",
+    "trim": "NQ5 1.6T AWD",
+    "market": "domestic",
+    "rank": 3,
+    "count": 61187,
+    "period": "2026-01/2026-11",
+    "length_mm": 4660,
+    "width_mm": 1865,
+    "height_mm": 1665,
+    "wheelbase_mm": 2755,
+    "front_mm": 905,
+    "rear_mm": 1000,
+    "radius_mm": 5700,
+    "spec_url": "https://www.kia.com/content/dam/kwcms/my/en/images/showroom/sportage-2024/2024/brochure/Kia-Sportage-Brochure-02122024V10.pdf#page=8",
+    "radius_url": "https://www.carexpert.com.au/kia/sportage/2024-sx-1-6l-suv-4x4-petrol-automatic-jsasafoo20231109",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "suv",
+      "hood": 27,
+      "roof_front": 61,
+      "roof_rear": 16,
+      "pillar": 18,
+      "rear_deck": 6,
+      "nose": 61,
+      "wheel_cm": 74,
+      "head": "hook",
+      "tail": "hook",
+      "wing": false,
+      "intake": "mesh",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4684",
+    "colors": [
+      {
+        "name": "스노우 화이트 펄",
+        "rgb": "cecfd2"
+      },
+      {
+        "name": "헤리티지 블루",
+        "rgb": "4d6779"
+      },
+      {
+        "name": "울프 그레이",
+        "rgb": "797c7e"
+      },
+      {
+        "name": "그래비티 그레이",
+        "rgb": "33373e"
+      },
+      {
+        "name": "퓨전 블랙",
+        "rgb": "1b1a18"
+      },
+      {
+        "name": "쉐도우 매트 그레이",
+        "rgb": "3d4145"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 1684,
+      "tire_mm": 235,
+      "power_kw": 130.18,
+      "torque_nm": 265,
+      "rating": "engine",
+      "source_url": "https://www.kia.com/content/dam/kwcms/my/en/images/showroom/sportage-2024/2024/brochure/Kia-Sportage-Brochure-02122024V10.pdf",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "carnival",
+    "brand": "기아",
+    "name": "카니발",
+    "trim": "KA4 HEV",
+    "market": "domestic",
+    "rank": 4,
+    "count": 57350,
+    "period": "2026-01/2026-11",
+    "length_mm": 5155,
+    "width_mm": 1995,
+    "height_mm": 1785,
+    "wheelbase_mm": 3090,
+    "front_mm": 935,
+    "rear_mm": 1130,
+    "radius_mm": 5900,
+    "spec_url": "https://www.kia.com/content/dam/kwcms/sg/en/pdf/Brochure/Brochure_Specs/CarnivalHybridBrochure_SpecSheet%28withoutQRCode%29.pdf#page=12",
+    "radius_url": "https://www.kia.com/content/dam/kwcms/sg/en/pdf/Brochure/Brochure_Specs/CarnivalHybridBrochure_SpecSheet%28withoutQRCode%29.pdf#page=12",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "minivan",
+      "hood": 22,
+      "roof_front": 70,
+      "roof_rear": 9,
+      "pillar": 9,
+      "rear_deck": 4,
+      "nose": 59,
+      "wheel_cm": 75,
+      "head": "fork",
+      "tail": "bar",
+      "wing": false,
+      "intake": "wide",
+      "rails": true,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4586",
+    "colors": [
+      {
+        "name": "스노우 화이트 펄",
+        "rgb": "f6f6f6"
+      },
+      {
+        "name": "아이보리 실버",
+        "rgb": "c3c3c4"
+      },
+      {
+        "name": "오로라 블랙 펄",
+        "rgb": "212221"
+      },
+      {
+        "name": "판테라 메탈",
+        "rgb": "434347"
+      },
+      {
+        "name": "세라믹 실버",
+        "rgb": "777b7a"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 2175,
+      "tire_mm": 235,
+      "power_kw": 180.0,
+      "torque_nm": 366,
+      "rating": "system",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4586&Lineup=54793",
+      "differential": null,
+      "differential_url": null,
+      "output_url": "https://www.kia.com/content/dam/kwcms/sg/en/pdf/Brochure/Brochure_Specs/CarnivalHybridBrochure_SpecSheet%28withoutQRCode%29.pdf#page=12",
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "avante",
+    "brand": "현대",
+    "name": "아반떼",
+    "trim": "CN7 Elantra 2.0 MPI",
+    "market": "domestic",
+    "rank": 5,
+    "count": 54185,
+    "period": "2026-01/2026-11",
+    "length_mm": 4710,
+    "width_mm": 1825,
+    "height_mm": 1415,
+    "wheelbase_mm": 2720,
+    "front_mm": 920,
+    "rear_mm": 1070,
+    "radius_mm": 5400,
+    "spec_url": "https://www.auto-data.net/en/hyundai-elantra-vii-cn7-facelift-2023-2.0-mpi-147hp-ivt-50582",
+    "radius_url": "https://www.auto-data.net/en/hyundai-elantra-vii-cn7-facelift-2023-2.0-mpi-147hp-ivt-50582",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "sedan",
+      "hood": 26,
+      "roof_front": 58,
+      "roof_rear": 26,
+      "pillar": 30,
+      "rear_deck": 10,
+      "nose": 59,
+      "wheel_cm": 65,
+      "head": "blade",
+      "tail": "h",
+      "wing": false,
+      "intake": "sport",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://www.hyundai.com/contents/repn-car/catalog/avante-catalog.pdf#page=21",
+    "colors": [
+      {
+        "name": "아틀라스 화이트",
+        "rgb": "f0f0f0"
+      },
+      {
+        "name": "사이버 그레이 메탈릭",
+        "rgb": "a0a3a6"
+      },
+      {
+        "name": "에코트로닉 그레이 펄",
+        "rgb": "535258"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1236,
+      "tire_mm": 195,
+      "power_kw": 108.12,
+      "torque_nm": 179,
+      "rating": "engine",
+      "source_url": "https://www.auto-data.net/en/hyundai-elantra-vii-cn7-facelift-2023-2.0-mpi-147hp-ivt-50582",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "seltos",
+    "brand": "기아",
+    "name": "셀토스",
+    "trim": "II 1.6 HEV",
+    "market": "domestic",
+    "rank": 6,
+    "count": 51277,
+    "period": "2026-01/2026-11",
+    "length_mm": 4430,
+    "width_mm": 1830,
+    "height_mm": 1610,
+    "wheelbase_mm": 2690,
+    "front_mm": 865,
+    "rear_mm": 875,
+    "radius_mm": 5360,
+    "spec_url": "https://www.auto-data.net/en/kia-seltos-ii-1.6-gdi-154hp-hybrid-dct-57744",
+    "radius_url": "https://www.auto-data.net/en/kia-seltos-ii-1.6-gdi-154hp-hybrid-dct-57744",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "suv",
+      "hood": 25,
+      "roof_front": 63,
+      "roof_rear": 11,
+      "pillar": 11,
+      "rear_deck": 4,
+      "nose": 63,
+      "wheel_cm": 69,
+      "head": "fork",
+      "tail": "fork",
+      "wing": false,
+      "intake": "mesh",
+      "rails": true,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4763",
+    "colors": [
+      {
+        "name": "스노우 화이트 펄",
+        "rgb": "f4f4f4"
+      },
+      {
+        "name": "아이스버그 그린",
+        "rgb": "657878"
+      },
+      {
+        "name": "그래비티 그레이",
+        "rgb": "53646b"
+      },
+      {
+        "name": "아이보리 실버",
+        "rgb": "878887"
+      },
+      {
+        "name": "프로스트 블루",
+        "rgb": "4b6a74"
+      },
+      {
+        "name": "퓨전 블랙",
+        "rgb": "040406"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1490,
+      "tire_mm": 215,
+      "power_kw": 113.27,
+      "torque_nm": 261,
+      "rating": "system",
+      "source_url": "https://www.auto-data.net/en/kia-seltos-ii-1.6-gdi-154hp-hybrid-dct-57744",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "sonata",
+    "brand": "현대",
+    "name": "쏘나타",
+    "trim": "DN8 2.5 GDi",
+    "market": "domestic",
+    "rank": 7,
+    "count": 51078,
+    "period": "2026-01/2026-11",
+    "length_mm": 4910,
+    "width_mm": 1860,
+    "height_mm": 1445,
+    "wheelbase_mm": 2840,
+    "front_mm": 950,
+    "rear_mm": 1120,
+    "radius_mm": 5450,
+    "spec_url": "https://www.auto-data.net/en/hyundai-sonata-viii-dn8-facelift-2023-g2.5-gdi-191hp-automatic-52589",
+    "radius_url": "https://www.auto-data.net/en/hyundai-sonata-viii-dn8-facelift-2023-g2.5-gdi-191hp-automatic-52589",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "sedan",
+      "hood": 30,
+      "roof_front": 55,
+      "roof_rear": 26,
+      "pillar": 33,
+      "rear_deck": 12,
+      "nose": 56,
+      "wheel_cm": 69,
+      "head": "bar",
+      "tail": "h",
+      "wing": false,
+      "intake": "slim",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4466",
+    "colors": [
+      {
+        "name": "세레니티 화이트 펄",
+        "rgb": "eff0ef"
+      },
+      {
+        "name": "트랜스 미션 블루 펄",
+        "rgb": "576067"
+      },
+      {
+        "name": "바이오 필릭 블루 펄",
+        "rgb": "060e1b"
+      },
+      {
+        "name": "어비스 블랙 펄",
+        "rgb": "131217"
+      },
+      {
+        "name": "얼티메이트 레드 메탈릭",
+        "rgb": "710212"
+      },
+      {
+        "name": "녹턴 그레이 메탈릭",
+        "rgb": "45484d"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1499,
+      "tire_mm": 205,
+      "power_kw": 140.48,
+      "torque_nm": 245,
+      "rating": "engine",
+      "source_url": "https://www.auto-data.net/en/hyundai-sonata-viii-dn8-facelift-2023-g2.5-gdi-191hp-automatic-52589",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "ray",
+    "brand": "기아",
+    "name": "레이",
+    "trim": "TAM 1.0",
+    "market": "domestic",
+    "rank": 8,
+    "count": 48571,
+    "period": "2026-01/2026-11",
+    "length_mm": 3595,
+    "width_mm": 1595,
+    "height_mm": 1700,
+    "wheelbase_mm": 2520,
+    "front_mm": null,
+    "rear_mm": null,
+    "radius_mm": null,
+    "spec_url": "https://www.kia.com/kr/vehicles/ray/specification",
+    "radius_url": null,
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "minivan",
+      "hood": 15,
+      "roof_front": 79,
+      "roof_rear": 6,
+      "pillar": 6,
+      "rear_deck": 2,
+      "nose": 56,
+      "wheel_cm": 55,
+      "head": "round",
+      "tail": "stack",
+      "wing": false,
+      "intake": "slot",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4689",
+    "colors": [
+      {
+        "name": "클리어 화이트",
+        "rgb": "ebecee"
+      },
+      {
+        "name": "아스트로 그레이",
+        "rgb": "52534e"
+      },
+      {
+        "name": "오로라 블랙 펄",
+        "rgb": "000000"
+      },
+      {
+        "name": "밀키 베이지",
+        "rgb": "c5c3bd"
+      },
+      {
+        "name": "아쿠아 민트",
+        "rgb": "a2c7c4"
+      },
+      {
+        "name": "어드벤쳐러스 그린",
+        "rgb": "4c5d55"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1085,
+      "tire_mm": 165,
+      "power_kw": 55.9,
+      "torque_nm": 95.12,
+      "rating": "engine",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4689&Lineup=54035",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "santa-fe",
+    "brand": "현대",
+    "name": "싼타페",
+    "trim": "MX5 HEV",
+    "market": "domestic",
+    "rank": 9,
+    "count": 38371,
+    "period": "2026-01/2026-11",
+    "length_mm": 4830,
+    "width_mm": 1900,
+    "height_mm": 1770,
+    "wheelbase_mm": 2815,
+    "front_mm": 915,
+    "rear_mm": 1100,
+    "radius_mm": 5800,
+    "spec_url": "https://www.hyundai.com/content/dam/hyundai/th/en/data/marketing/brochure/product/all-new-santa-fe-awd/2026-POSM-Leaflet-The-New-SANTA-FE-EN.pdf?productCode=all-new-santa-fe-hybrid#page=2",
+    "radius_url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/SANTA_FE_HEV_Tech_and_Specpdf#page=2",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "suv",
+      "hood": 27,
+      "roof_front": 64,
+      "roof_rear": 7,
+      "pillar": 7,
+      "rear_deck": 3,
+      "nose": 64,
+      "wheel_cm": 74,
+      "head": "h",
+      "tail": "h",
+      "wing": false,
+      "intake": "box",
+      "rails": true,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4435",
+    "colors": [
+      {
+        "name": "크리미 화이트 펄",
+        "rgb": "eeedee"
+      },
+      {
+        "name": "크리미 화이트 매트",
+        "rgb": "ecebeb"
+      },
+      {
+        "name": "얼씨 브래스 메탈릭 매트",
+        "rgb": "83624f"
+      },
+      {
+        "name": "사이버 세이지 펄",
+        "rgb": "d5d6d1"
+      },
+      {
+        "name": "페블 블루 펄",
+        "rgb": "707378"
+      },
+      {
+        "name": "오카도 그린 펄",
+        "rgb": "8e855c"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 1995,
+      "tire_mm": 255,
+      "power_kw": 170.64,
+      "torque_nm": 367,
+      "rating": "system",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/th/en/data/marketing/brochure/product/all-new-santa-fe-awd/2026-POSM-Leaflet-The-New-SANTA-FE-EN.pdf?productCode=all-new-santa-fe-hybrid",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "tucson",
+    "brand": "현대",
+    "name": "투싼",
+    "trim": "NX4 2.0 AT",
+    "market": "domestic",
+    "rank": 10,
+    "count": 34656,
+    "period": "2026-01/2026-11",
+    "length_mm": 4640,
+    "width_mm": 1865,
+    "height_mm": 1665,
+    "wheelbase_mm": 2755,
+    "front_mm": 905,
+    "rear_mm": 980,
+    "radius_mm": 5900,
+    "spec_url": "https://cdn.hyundai.co.za/NX4_MY25_Tucson_Spec_sheet_20250318__1__pdf_1748518663.pdf#page=2",
+    "radius_url": "https://www.carexpert.com.au/hyundai/tucson/2025-2l-suv-fwd-petrol-automatic-jof5fgf820240617",
+    "sales_url": "https://carprism.tmhub.co.kr/articles/korea-2026-best-selling-domestic-cars-jan-nov-cumulative-top10-vs-2025-annual.html",
+    "profile": {
+      "body": "suv",
+      "hood": 28,
+      "roof_front": 61,
+      "roof_rear": 18,
+      "pillar": 19,
+      "rear_deck": 5,
+      "nose": 60,
+      "wheel_cm": 74,
+      "head": "twin",
+      "tail": "blade",
+      "wing": false,
+      "intake": "mesh",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4592",
+    "colors": [
+      {
+        "name": "팬텀 블랙 펄",
+        "rgb": "171718"
+      },
+      {
+        "name": "크리미 화이트 펄",
+        "rgb": "f2f1ee"
+      },
+      {
+        "name": "쉬머링 실버 메탈릭",
+        "rgb": "a9a9a9"
+      },
+      {
+        "name": "에코트로닉 그레이 펄",
+        "rgb": "3c3c3a"
+      },
+      {
+        "name": "얼티메이트 레드 메탈릭",
+        "rgb": "741e1d"
+      },
+      {
+        "name": "오션 인디고 펄",
+        "rgb": "1d262d"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1495,
+      "tire_mm": 235,
+      "power_kw": 115.0,
+      "torque_nm": 192,
+      "rating": "engine",
+      "source_url": "https://www.carexpert.com.au/hyundai/tucson/2025-2l-suv-fwd-petrol-automatic-jof5fgf820240617",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "model-y",
+    "brand": "테슬라",
+    "name": "모델 Y",
+    "trim": "Premium RWD 5인승",
+    "market": "imported",
+    "rank": 1,
+    "count": 90497,
+    "period": "2026-01/2026-11",
+    "length_mm": 4790,
+    "width_mm": 1920,
+    "height_mm": 1624,
+    "wheelbase_mm": 2890,
+    "front_mm": 889,
+    "rear_mm": 1011,
+    "radius_mm": 6065,
+    "spec_url": "https://www.tesla.com/ownersmanual/modely/ko_kr/GUID-1E76B638-7B12-4D9A-8767-94B7F1E92A0E.html",
+    "radius_url": "https://www.tesla.com/ownersmanual/modely/en_eu/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "fastback",
+      "hood": 21,
+      "roof_front": 56,
+      "roof_rear": 29,
+      "pillar": 34,
+      "rear_deck": 5,
+      "nose": 53,
+      "wheel_cm": 72,
+      "head": "bar",
+      "tail": "bar",
+      "wing": false,
+      "intake": "smooth",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4667",
+    "colors": [
+      {
+        "name": "Stealth Grey",
+        "rgb": "2a2930"
+      },
+      {
+        "name": "Pearl White Multi-Coat",
+        "rgb": "f0f1f3"
+      },
+      {
+        "name": "Diamond Black",
+        "rgb": "161616"
+      },
+      {
+        "name": "Glacier Blue",
+        "rgb": "486992"
+      },
+      {
+        "name": "Ultra Red",
+        "rgb": "ab0014"
+      },
+      {
+        "name": "Quicksilver",
+        "rgb": "ababab"
+      }
+    ],
+    "performance": {
+      "drive": "RR",
+      "curb_kg": 1920,
+      "tire_mm": 255,
+      "power_kw": 255.22,
+      "torque_nm": 419.72,
+      "rating": "motor",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4667&Lineup=54659",
+      "differential": "open",
+      "differential_url": "https://cleantechnica.com/2023/08/31/what-makes-your-tesla-model-3-or-model-y-go-video/",
+      "differential_scope": "family only, trim unverified"
+    }
+  },
+  {
+    "id": "e-class",
+    "brand": "벤츠",
+    "name": "E클래스",
+    "trim": "W214 E 200 4MATIC",
+    "market": "imported",
+    "rank": 2,
+    "count": 22555,
+    "period": "2026-01/2026-11",
+    "length_mm": 4949,
+    "width_mm": 1880,
+    "height_mm": 1469,
+    "wheelbase_mm": 2961,
+    "front_mm": 848,
+    "rear_mm": 1140,
+    "radius_mm": 6000,
+    "spec_url": "https://www.auto-data.net/en/mercedes-benz-e-class-w214-e-200-204hp-mild-hybrid-4matic-9g-tronic-50065",
+    "radius_url": "https://www.auto-data.net/en/mercedes-benz-e-class-w214-e-200-204hp-mild-hybrid-4matic-9g-tronic-50065",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "sedan",
+      "hood": 33,
+      "roof_front": 55,
+      "roof_rear": 24,
+      "pillar": 29,
+      "rear_deck": 15,
+      "nose": 56,
+      "wheel_cm": 71,
+      "head": "round",
+      "tail": "twin",
+      "wing": false,
+      "intake": "oval",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4516",
+    "colors": [
+      {
+        "name": "폴라 화이트",
+        "rgb": "ffffff"
+      },
+      {
+        "name": "베르데 실버",
+        "rgb": "6d8385"
+      },
+      {
+        "name": "옵시디안 블랙",
+        "rgb": "0c0c0c"
+      },
+      {
+        "name": "노틱 블루",
+        "rgb": "020a24"
+      },
+      {
+        "name": "벨벳 브라운",
+        "rgb": "786c63"
+      },
+      {
+        "name": "그라파이트 그레이",
+        "rgb": "3e4147"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 1815,
+      "tire_mm": 225,
+      "power_kw": 150.04,
+      "torque_nm": 320,
+      "rating": "engine",
+      "source_url": "https://www.auto-data.net/en/mercedes-benz-e-class-w214-e-200-204hp-mild-hybrid-4matic-9g-tronic-50065",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "5-series",
+    "brand": "BMW",
+    "name": "5시리즈",
+    "trim": "G60 520i",
+    "market": "imported",
+    "rank": 3,
+    "count": 21522,
+    "period": "2026-01/2026-11",
+    "length_mm": 5060,
+    "width_mm": 1900,
+    "height_mm": 1515,
+    "wheelbase_mm": 2995,
+    "front_mm": 945,
+    "rear_mm": 1120,
+    "radius_mm": 6150,
+    "spec_url": "https://www.auto-data.net/en/bmw-5-series-sedan-g60-520i-208hp-mild-hybrid-steptronic-48716",
+    "radius_url": "https://www.auto-data.net/en/bmw-5-series-sedan-g60-520i-208hp-mild-hybrid-steptronic-48716",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "sedan",
+      "hood": 34,
+      "roof_front": 54,
+      "roof_rear": 25,
+      "pillar": 30,
+      "rear_deck": 16,
+      "nose": 59,
+      "wheel_cm": 70,
+      "head": "twin",
+      "tail": "blade",
+      "wing": false,
+      "intake": "deep",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4517",
+    "colors": [
+      {
+        "name": "알파인 화이트",
+        "rgb": "e8e8e8"
+      },
+      {
+        "name": "블랙 사파이어",
+        "rgb": "111111"
+      },
+      {
+        "name": "소피스토 그레이",
+        "rgb": "333436"
+      },
+      {
+        "name": "케이프 요크 그린",
+        "rgb": "3c4f49"
+      },
+      {
+        "name": "카본 블랙",
+        "rgb": "0b0c11"
+      },
+      {
+        "name": "M 브루클린 그레이",
+        "rgb": "8a9392"
+      }
+    ],
+    "performance": {
+      "drive": "FR",
+      "curb_kg": 1725,
+      "tire_mm": 225,
+      "power_kw": 152.98,
+      "torque_nm": 330,
+      "rating": "system",
+      "source_url": "https://www.auto-data.net/en/bmw-5-series-sedan-g60-520i-208hp-mild-hybrid-steptronic-48716",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "model-3",
+    "brand": "테슬라",
+    "name": "모델 3",
+    "trim": "RWD",
+    "market": "imported",
+    "rank": 4,
+    "count": 16188,
+    "period": "2026-01/2026-11",
+    "length_mm": 4720,
+    "width_mm": 1850,
+    "height_mm": 1440,
+    "wheelbase_mm": 2875,
+    "front_mm": 868,
+    "rear_mm": 977,
+    "radius_mm": 5850,
+    "spec_url": "https://www.tesla.com/ownersmanual/model3/en_us/GUID-56562137-FC31-4110-A13C-9A9FC6657BF0.html",
+    "radius_url": "https://www.tesla.com/ownersmanual/model3/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "fastback",
+      "hood": 24,
+      "roof_front": 56,
+      "roof_rear": 27,
+      "pillar": 31,
+      "rear_deck": 8,
+      "nose": 53,
+      "wheel_cm": 67,
+      "head": "blade",
+      "tail": "hook",
+      "wing": false,
+      "intake": "smooth",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4610",
+    "colors": [
+      {
+        "name": "Pearl White Multi-Coat",
+        "rgb": "f0f1f3"
+      },
+      {
+        "name": "Diamond Black",
+        "rgb": "161616"
+      },
+      {
+        "name": "Marine Blue",
+        "rgb": "082350"
+      },
+      {
+        "name": "Stealth Grey",
+        "rgb": "2a2930"
+      },
+      {
+        "name": "Ultra Red",
+        "rgb": "ab0014"
+      },
+      {
+        "name": "Quicksilver",
+        "rgb": "ababab"
+      }
+    ],
+    "performance": {
+      "drive": "RR",
+      "curb_kg": 1760,
+      "tire_mm": 235,
+      "power_kw": 208.15,
+      "torque_nm": 350.1,
+      "rating": "motor",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4610&Lineup=54660",
+      "differential": "open",
+      "differential_url": "https://cleantechnica.com/2023/08/31/what-makes-your-tesla-model-3-or-model-y-go-video/",
+      "differential_scope": "family only, trim unverified"
+    }
+  },
+  {
+    "id": "dolphin",
+    "brand": "BYD",
+    "name": "돌핀",
+    "trim": "4290 mm",
+    "market": "imported",
+    "rank": 5,
+    "count": 9729,
+    "period": "2026-01/2026-11",
+    "length_mm": 4290,
+    "width_mm": 1770,
+    "height_mm": 1570,
+    "wheelbase_mm": 2700,
+    "front_mm": 830,
+    "rear_mm": 760,
+    "radius_mm": 5250,
+    "spec_url": "https://bydautomotive.com.au/brochures/BYD-DOLPHIN-Owners-Handbook-2023.pdf#page=180",
+    "radius_url": "https://www.byd.com/material/byd-site/eu/pdfs/dolphin/DOLPHIN%202025-0625-BPS-EN-V2.pdf#page=1",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "hatch",
+      "hood": 19,
+      "roof_front": 68,
+      "roof_rear": 16,
+      "pillar": 17,
+      "rear_deck": 5,
+      "nose": 59,
+      "wheel_cm": 64,
+      "head": "round",
+      "tail": "bar",
+      "wing": false,
+      "intake": "smooth",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4704",
+    "colors": [
+      {
+        "name": "Sand White",
+        "rgb": "c4c4a8"
+      },
+      {
+        "name": "Ski White",
+        "rgb": "e2e6e7"
+      },
+      {
+        "name": "Time Grey + Ski White",
+        "rgb": "565c66"
+      },
+      {
+        "name": "Cosmos Black + Atlantis Grey",
+        "rgb": "070e18"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1520,
+      "tire_mm": 205,
+      "power_kw": 70.02,
+      "torque_nm": 180.44,
+      "rating": "motor",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4704&Lineup=53516",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "glc",
+    "brand": "벤츠",
+    "name": "GLC",
+    "trim": "X254 300d 4MATIC",
+    "market": "imported",
+    "rank": 6,
+    "count": 7724,
+    "period": "2026-01/2026-11",
+    "length_mm": 4716,
+    "width_mm": 1890,
+    "height_mm": 1640,
+    "wheelbase_mm": 2888,
+    "front_mm": 843,
+    "rear_mm": 985,
+    "radius_mm": 5450,
+    "spec_url": "https://www.auto-data.net/en/mercedes-benz-glc-suv-x254-glc-300d-269hp-mild-hybrid-4matic-9g-tronic-51707",
+    "radius_url": "https://www.auto-data.net/en/mercedes-benz-glc-suv-x254-glc-300d-269hp-mild-hybrid-4matic-9g-tronic-51707",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "suv",
+      "hood": 32,
+      "roof_front": 56,
+      "roof_rear": 20,
+      "pillar": 23,
+      "rear_deck": 8,
+      "nose": 61,
+      "wheel_cm": 74,
+      "head": "blade",
+      "tail": "twin",
+      "wing": false,
+      "intake": "oval",
+      "rails": true,
+      "spokes": 8
+    },
+    "colors_url": "https://insightbenz.co.kr/cars/glc.html",
+    "colors": [
+      {
+        "name": "베르데 실버",
+        "rgb": "9da39d"
+      },
+      {
+        "name": "폴라 화이트",
+        "rgb": "f6f6f6"
+      },
+      {
+        "name": "옵시디안 블랙",
+        "rgb": "23242a"
+      },
+      {
+        "name": "그라파이트 그레이",
+        "rgb": "565860"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 1950,
+      "tire_mm": 235,
+      "power_kw": 197.85,
+      "torque_nm": 550,
+      "rating": "engine",
+      "source_url": "https://www.auto-data.net/en/mercedes-benz-glc-suv-x254-glc-300d-269hp-mild-hybrid-4matic-9g-tronic-51707",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "sealion-7",
+    "brand": "BYD",
+    "name": "씰리온 7",
+    "trim": "RWD",
+    "market": "imported",
+    "rank": 7,
+    "count": 7635,
+    "period": "2026-01/2026-11",
+    "length_mm": 4830,
+    "width_mm": 1925,
+    "height_mm": 1620,
+    "wheelbase_mm": 2930,
+    "front_mm": 900,
+    "rear_mm": 1000,
+    "radius_mm": 5850,
+    "spec_url": "https://bydautomotive.com.au/brochures/BYD-SEALION-7-Owners-Handbook-2025.pdf#page=202",
+    "radius_url": "https://www.byd.com/material/byd-site/eu/pdfs/sealion-7/SEALION%207-1124-BPS-EN-8P-V2-print.pdf#page=2",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "fastback",
+      "hood": 25,
+      "roof_front": 55,
+      "roof_rear": 28,
+      "pillar": 32,
+      "rear_deck": 6,
+      "nose": 57,
+      "wheel_cm": 72,
+      "head": "fork",
+      "tail": "bar",
+      "wing": false,
+      "intake": "smooth",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4706",
+    "colors": [
+      {
+        "name": "샤크 그레이",
+        "rgb": "c1c4ca"
+      },
+      {
+        "name": "아틀란티스 그레이",
+        "rgb": "445873"
+      },
+      {
+        "name": "오로라 화이트",
+        "rgb": "dde0e2"
+      },
+      {
+        "name": "코스모스 블랙",
+        "rgb": "18171d"
+      }
+    ],
+    "performance": {
+      "drive": "RR",
+      "curb_kg": 2225,
+      "tire_mm": 235,
+      "power_kw": 230.21,
+      "torque_nm": 379.52,
+      "rating": "motor",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4706&Lineup=53743",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "x3",
+    "brand": "BMW",
+    "name": "X3",
+    "trim": "G45 20 xDrive",
+    "market": "imported",
+    "rank": 8,
+    "count": 7585,
+    "period": "2026-01/2026-11",
+    "length_mm": 4755,
+    "width_mm": 1920,
+    "height_mm": 1660,
+    "wheelbase_mm": 2865,
+    "front_mm": 880,
+    "rear_mm": 1010,
+    "radius_mm": 6100,
+    "spec_url": "https://www.auto-data.net/en/bmw-x3-g45-20-208hp-mild-hybrid-xdrive-steptronic-52050",
+    "radius_url": "https://www.auto-data.net/en/bmw-x3-g45-20-208hp-mild-hybrid-xdrive-steptronic-52050",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "suv",
+      "hood": 31,
+      "roof_front": 57,
+      "roof_rear": 15,
+      "pillar": 15,
+      "rear_deck": 6,
+      "nose": 63,
+      "wheel_cm": 73,
+      "head": "twin",
+      "tail": "fork",
+      "wing": false,
+      "intake": "deep",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://www.carisyou.com/car/7737/Spec",
+    "colors": [
+      {
+        "name": "아틱 레이스 블루",
+        "rgb": "63839d"
+      },
+      {
+        "name": "알파인 화이트",
+        "rgb": "fafafa"
+      },
+      {
+        "name": "스카이스크래퍼 그레이",
+        "rgb": "848989"
+      },
+      {
+        "name": "블랙 사파이어",
+        "rgb": "282732"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 1855,
+      "tire_mm": 225,
+      "power_kw": 152.98,
+      "torque_nm": 330,
+      "rating": "system",
+      "source_url": "https://www.auto-data.net/en/bmw-x3-g45-20-208hp-mild-hybrid-xdrive-steptronic-52050",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "x5",
+    "brand": "BMW",
+    "name": "X5",
+    "trim": "G05 LCI 40i",
+    "market": "imported",
+    "rank": 9,
+    "count": 6032,
+    "period": "2026-01/2026-11",
+    "length_mm": 4935,
+    "width_mm": 2004,
+    "height_mm": 1765,
+    "wheelbase_mm": 2975,
+    "front_mm": 887,
+    "rear_mm": 1073,
+    "radius_mm": 6300,
+    "spec_url": "https://www.auto-data.net/en/bmw-x5-g05-lci-facelift-2023-40i-380hp-mild-hybrid-xdrive-steptronic-47464",
+    "radius_url": "https://www.auto-data.net/en/bmw-x5-g05-lci-facelift-2023-40i-380hp-mild-hybrid-xdrive-steptronic-47464",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "suv",
+      "hood": 33,
+      "roof_front": 56,
+      "roof_rear": 16,
+      "pillar": 16,
+      "rear_deck": 6,
+      "nose": 64,
+      "wheel_cm": 77,
+      "head": "blade",
+      "tail": "hook",
+      "wing": false,
+      "intake": "wide",
+      "rails": true,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4475",
+    "colors": [
+      {
+        "name": "블랙 사파이어 메탈릭",
+        "rgb": "111111"
+      },
+      {
+        "name": "카본 블랙 메탈릭",
+        "rgb": "0c0c14"
+      },
+      {
+        "name": "맨해탄 메탈릭",
+        "rgb": "585544"
+      },
+      {
+        "name": "미네랄 화이트 메탈릭",
+        "rgb": "e4e3e1"
+      },
+      {
+        "name": "스카이스크래퍼 그레이 메탈릭",
+        "rgb": "737c7b"
+      },
+      {
+        "name": "브루클린 그레이 메탈릭",
+        "rgb": "858e8f"
+      }
+    ],
+    "performance": {
+      "drive": "AWD",
+      "curb_kg": 2165,
+      "tire_mm": 265,
+      "power_kw": 279.49,
+      "torque_nm": 520,
+      "rating": "engine",
+      "source_url": "https://www.auto-data.net/en/bmw-x5-g05-lci-facelift-2023-40i-380hp-mild-hybrid-xdrive-steptronic-47464",
+      "differential": null,
+      "differential_url": null,
+      "differential_scope": "unverified"
+    }
+  },
+  {
+    "id": "3-series",
+    "brand": "BMW",
+    "name": "3시리즈",
+    "trim": "G20 LCI 320i",
+    "market": "imported",
+    "rank": 10,
+    "count": 5962,
+    "period": "2026-01/2026-11",
+    "length_mm": 4713,
+    "width_mm": 1827,
+    "height_mm": 1440,
+    "wheelbase_mm": 2851,
+    "front_mm": 803,
+    "rear_mm": 1059,
+    "radius_mm": 6000,
+    "spec_url": "https://www.auto-data.net/en/bmw-3-series-sedan-g20-lci-facelift-2022-320i-170hp-steptronic-51798",
+    "radius_url": "https://www.auto-data.net/en/bmw-3-series-sedan-g20-lci-facelift-2022-320i-170hp-steptronic-51798",
+    "sales_url": "https://datafact.org/auto/kr-import-car-model-monthly",
+    "profile": {
+      "body": "sedan",
+      "hood": 32,
+      "roof_front": 56,
+      "roof_rear": 25,
+      "pillar": 31,
+      "rear_deck": 15,
+      "nose": 58,
+      "wheel_cm": 66,
+      "head": "hook",
+      "tail": "blade",
+      "wing": false,
+      "intake": "deep",
+      "rails": false,
+      "spokes": 6
+    },
+    "colors_url": "https://www.carisyou.com/car/7716/Spec",
+    "colors": [
+      {
+        "name": "아틱 레이스 블루",
+        "rgb": "63839d"
+      },
+      {
+        "name": "알파인 화이트",
+        "rgb": "fafafa"
+      },
+      {
+        "name": "스카이스크래퍼 그레이",
+        "rgb": "848989"
+      },
+      {
+        "name": "블랙 사파이어",
+        "rgb": "282732"
+      }
+    ],
+    "performance": {
+      "drive": "FR",
+      "curb_kg": 1515,
+      "tire_mm": 225,
+      "power_kw": 125.03,
+      "torque_nm": 250,
+      "rating": "engine",
+      "source_url": "https://www.auto-data.net/en/bmw-3-series-sedan-g20-lci-facelift-2022-320i-170hp-steptronic-51798",
+      "differential": "open",
+      "differential_url": "https://birdsauto.com/news/new-bmw-quaife-atb-limited-slip-differential-g20-g21-330i-330ix-320i-320d",
+      "differential_scope": "family only, trim unverified"
+    }
+  },
+  {
+    "id": "avante-n",
+    "brand": "현대",
+    "name": "아반떼 N",
+    "trim": "Elantra N 2.0 터보 8단 DCT",
+    "market": "domestic",
+    "special": true,
+    "length_mm": 4710,
+    "width_mm": 1825,
+    "height_mm": 1415,
+    "wheelbase_mm": 2720,
+    "front_mm": 920,
+    "rear_mm": 1070,
+    "radius_mm": 5850,
+    "spec_url": "https://www.hyundai.com/contents/repn-car/catalog/spec/avante_n-27my-spec.pdf#page=1",
+    "radius_url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/i30-sedan-n/docs/Hyundai_i30_Sedan_N_MY24_Spec_Sheet.pdf#page=1",
+    "profile": {
+      "body": "sedan",
+      "hood": 26,
+      "roof_front": 58,
+      "roof_rear": 26,
+      "pillar": 30,
+      "rear_deck": 10,
+      "nose": 57,
+      "wheel_cm": 66,
+      "head": "blade",
+      "tail": "h",
+      "wing": true,
+      "intake": "sport",
+      "rails": false,
+      "spokes": 8
+    },
+    "colors_url": "https://auto.danawa.com/auto/model?Model=4564",
+    "colors": [
+      {
+        "name": "퍼포먼스 블루",
+        "rgb": "8fc1e7"
+      },
+      {
+        "name": "어비스 블랙 펄",
+        "rgb": "141414"
+      },
+      {
+        "name": "아틀라스 화이트",
+        "rgb": "f0f0f0"
+      },
+      {
+        "name": "에코트로닉 그레이 펄",
+        "rgb": "535258"
+      }
+    ],
+    "performance": {
+      "drive": "FF",
+      "curb_kg": 1520,
+      "tire_mm": 245,
+      "power_kw": 205.94,
+      "torque_nm": 392.27,
+      "rating": "engine",
+      "source_url": "https://auto.danawa.com/auto/spec?Model=4564&Lineup=54940",
+      "differential": "e-LSD",
+      "differential_url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/i30-sedan-n/docs/Hyundai_i30_Sedan_N_MY24_Spec_Sheet.pdf#page=1",
+      "differential_scope": "i30 Sedan N MY24, Australia"
+    }
+  }
+]
